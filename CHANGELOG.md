@@ -1,5 +1,18 @@
 # Changelog
 
+## [0.8.5](https://github.com/band-ai/band-wezterm/compare/v0.8.4...v0.8.5) (2026-12-13)
+
+
+### Bug Fixes
+
+* **band-wezterm:** adopt phoenix-channels-python-client 0.5 Channel API ([#66](https://github.com/band-ai/band-wezterm/issues/66)) ([c40930d](https://github.com/band-ai/band-wezterm/commit/c40930da321533ecb6c52be10ba8db89138a12d9))
+
+
+### Documentation
+
+* replace old Band mascot with the new Band logo ([9e6b800](https://github.com/band-ai/band-wezterm/commit/9e6b800fbd387433fc3c2e92c686ccd1a4024a94))
+* replace old Band mascot with the new Band logo ([affc0ec](https://github.com/band-ai/band-wezterm/commit/affc0eced6f23b7cbfd3184ec8b770dc63cfdffc))
+
 ## [0.8.4](https://github.com/band-ai/band-wezterm/compare/v0.8.3...v0.8.4) (2026-11-15)
 
 
